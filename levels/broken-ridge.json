@@ -1,0 +1,81 @@
+{
+  "id": "broken-ridge",
+  "name": "Broken Ridge",
+  "summary": "A mined ridge splits the sea. Submarines wait on both sides.",
+  "look": "storm",
+  "width": 3200,
+  "depth": 940,
+  "layer": null,
+  "hull": 5,
+  "challenge": 3,
+  "par": 270,
+  "endless": false,
+  "start": { "x": 520, "y": 420 },
+  "floor": [
+    [0, 820],
+    [420, 900],
+    [820, 780],
+    [1100, 520],
+    [1320, 420],
+    [1520, 600],
+    [1760, 440],
+    [1980, 380],
+    [2200, 640],
+    [2500, 880],
+    [2860, 940],
+    [3200, 840]
+  ],
+  "mines": [
+    { "x": 1080, "y": 400 },
+    { "x": 1320, "y": 250 },
+    { "x": 1320, "y": 330 },
+    { "x": 1540, "y": 420 },
+    { "x": 1540, "y": 510 },
+    { "x": 1960, "y": 210 },
+    { "x": 1960, "y": 300 },
+    { "x": 2210, "y": 470 },
+    { "x": 2300, "y": 600 }
+  ],
+  "waves": [
+    { "units": [
+      { "type": "hunter", "from": "right", "after": 0, "depth": 420 },
+      { "type": "freighter", "from": "right", "after": 2 },
+      { "type": "freighter", "from": "right", "after": 7 }
+    ] },
+    { "units": [
+      { "type": "escort", "from": "left", "after": 0 },
+      { "type": "escort", "from": "right", "after": 1 },
+      { "type": "tanker", "from": "right", "after": 2 },
+      { "type": "hunter", "from": "left", "after": 3, "depth": 380 },
+      { "type": "escort", "from": "right", "after": 7 }
+    ] },
+    { "units": [
+      { "type": "hunter", "from": "left", "after": 0, "depth": 600 },
+      { "type": "hunter", "from": "right", "after": 0, "depth": 560 },
+      { "type": "hunter", "from": "right", "after": 4, "depth": 240 },
+      { "type": "hunter", "from": "left", "after": 5, "depth": 200 }
+    ] },
+    { "units": [
+      { "type": "destroyer", "from": "right", "after": 0 },
+      { "type": "stalker", "from": "left", "after": 1, "depth": 640 },
+      { "type": "freighter", "from": "left", "after": 3 },
+      { "type": "hunter", "from": "right", "after": 4, "depth": 400 },
+      { "type": "escort", "from": "left", "after": 7 }
+    ] },
+    { "units": [
+      { "type": "destroyer", "from": "left", "after": 0 },
+      { "type": "destroyer", "from": "right", "after": 2 },
+      { "type": "tanker", "from": "left", "after": 3 },
+      { "type": "hunter", "from": "right", "after": 4, "depth": 500 },
+      { "type": "hunter", "from": "left", "after": 6, "depth": 300 }
+    ] },
+    { "units": [
+      { "type": "stalker", "from": "left", "after": 0, "depth": 520 },
+      { "type": "stalker", "from": "right", "after": 1, "depth": 700 },
+      { "type": "escort", "from": "left", "after": 2 },
+      { "type": "escort", "from": "right", "after": 3 },
+      { "type": "destroyer", "from": "left", "after": 8 },
+      { "type": "hunter", "from": "right", "after": 9, "depth": 300 }
+    ] }
+  ]
+}

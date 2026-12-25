@@ -1,0 +1,66 @@
+{
+  "id": "long-night",
+  "name": "Long Night",
+  "summary": "No last wave. Each round is faster, so go for the high score.",
+  "look": "night",
+  "width": 3600,
+  "depth": 1000,
+  "layer": 460,
+  "hull": 5,
+  "challenge": 4,
+  "par": 300,
+  "endless": true,
+  "start": { "x": 1800, "y": 400 },
+  "floor": [
+    [0, 900],
+    [400, 960],
+    [800, 820],
+    [1200, 930],
+    [1500, 760],
+    [1800, 980],
+    [2150, 1000],
+    [2500, 800],
+    [2850, 920],
+    [3250, 850],
+    [3600, 920]
+  ],
+  "mines": [
+    { "x": 1480, "y": 560 },
+    { "x": 1500, "y": 650 },
+    { "x": 2500, "y": 600 },
+    { "x": 2520, "y": 690 },
+    { "x": 820, "y": 640 },
+    { "x": 2860, "y": 300 }
+  ],
+  "waves": [
+    { "units": [
+      { "type": "freighter", "from": "left", "after": 0 },
+      { "type": "freighter", "from": "right", "after": 2 },
+      { "type": "hunter", "from": "right", "after": 4, "depth": 420 }
+    ] },
+    { "units": [
+      { "type": "escort", "from": "left", "after": 0 },
+      { "type": "tanker", "from": "left", "after": 2 },
+      { "type": "hunter", "from": "left", "after": 5, "depth": 300 },
+      { "type": "escort", "from": "right", "after": 7 }
+    ] },
+    { "units": [
+      { "type": "stalker", "from": "right", "after": 0, "depth": 620 },
+      { "type": "freighter", "from": "right", "after": 2 },
+      { "type": "hunter", "from": "left", "after": 4, "depth": 520 }
+    ] },
+    { "units": [
+      { "type": "destroyer", "from": "left", "after": 0 },
+      { "type": "tanker", "from": "right", "after": 2 },
+      { "type": "stalker", "from": "left", "after": 6, "depth": 700 },
+      { "type": "escort", "from": "right", "after": 9 }
+    ] },
+    { "units": [
+      { "type": "destroyer", "from": "right", "after": 0 },
+      { "type": "hunter", "from": "left", "after": 2, "depth": 300 },
+      { "type": "hunter", "from": "right", "after": 5, "depth": 640 },
+      { "type": "stalker", "from": "left", "after": 9, "depth": 560 },
+      { "type": "freighter", "from": "left", "after": 3 }
+    ] }
+  ]
+}

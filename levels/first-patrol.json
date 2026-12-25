@@ -1,0 +1,48 @@
+{
+  "id": "first-patrol",
+  "name": "First Patrol",
+  "summary": "Slow freighters, one escort and a first enemy submarine.",
+  "look": "dusk",
+  "width": 2400,
+  "depth": 640,
+  "layer": null,
+  "hull": 5,
+  "challenge": 1,
+  "par": 150,
+  "endless": false,
+  "start": { "x": 1200, "y": 260 },
+  "floor": [
+    [0, 560],
+    [300, 600],
+    [620, 540],
+    [900, 610],
+    [1300, 640],
+    [1650, 560],
+    [2000, 610],
+    [2400, 570]
+  ],
+  "mines": [],
+  "waves": [
+    { "units": [
+      { "type": "freighter", "from": "left", "after": 0 },
+      { "type": "freighter", "from": "right", "after": 3 }
+    ] },
+    { "units": [
+      { "type": "freighter", "from": "right", "after": 0 },
+      { "type": "escort", "from": "left", "after": 2 },
+      { "type": "freighter", "from": "left", "after": 8 }
+    ] },
+    { "units": [
+      { "type": "hunter", "from": "right", "after": 0, "depth": 300 },
+      { "type": "tanker", "from": "left", "after": 2 },
+      { "type": "escort", "from": "left", "after": 7 }
+    ] },
+    { "units": [
+      { "type": "escort", "from": "left", "after": 0 },
+      { "type": "escort", "from": "right", "after": 6 },
+      { "type": "freighter", "from": "left", "after": 3 },
+      { "type": "hunter", "from": "left", "after": 4, "depth": 380 },
+      { "type": "hunter", "from": "right", "after": 12, "depth": 240 }
+    ] }
+  ]
+}

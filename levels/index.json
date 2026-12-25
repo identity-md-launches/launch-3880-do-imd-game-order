@@ -1,0 +1,6 @@
+[
+  { "id": "first-patrol", "name": "First Patrol", "summary": "Slow freighters, one escort and a first enemy submarine." },
+  { "id": "cold-layer", "name": "Cold Layer", "summary": "Hide under the cold layer, where ships barely hear you." },
+  { "id": "broken-ridge", "name": "Broken Ridge", "summary": "A mined ridge splits the sea. Submarines wait on both sides." },
+  { "id": "long-night", "name": "Long Night", "summary": "No last wave. Each round is faster, so go for the high score." }
+]

@@ -1,0 +1,66 @@
+{
+  "id": "cold-layer",
+  "name": "Cold Layer",
+  "summary": "Hide under the cold layer, where ships barely hear you.",
+  "look": "dawn",
+  "width": 3000,
+  "depth": 860,
+  "layer": 380,
+  "hull": 5,
+  "challenge": 2,
+  "par": 210,
+  "endless": false,
+  "start": { "x": 1500, "y": 520 },
+  "floor": [
+    [0, 760],
+    [360, 820],
+    [700, 700],
+    [1050, 800],
+    [1500, 860],
+    [1900, 740],
+    [2300, 830],
+    [2650, 720],
+    [3000, 780]
+  ],
+  "mines": [
+    { "x": 700, "y": 430 },
+    { "x": 760, "y": 520 },
+    { "x": 2280, "y": 430 },
+    { "x": 2220, "y": 540 }
+  ],
+  "waves": [
+    { "units": [
+      { "type": "freighter", "from": "left", "after": 0 },
+      { "type": "escort", "from": "left", "after": 1 },
+      { "type": "tanker", "from": "right", "after": 2 },
+      { "type": "escort", "from": "right", "after": 5 }
+    ] },
+    { "units": [
+      { "type": "hunter", "from": "left", "after": 0, "depth": 500 },
+      { "type": "hunter", "from": "right", "after": 1, "depth": 260 },
+      { "type": "freighter", "from": "right", "after": 2 },
+      { "type": "hunter", "from": "right", "after": 7, "depth": 560 }
+    ] },
+    { "units": [
+      { "type": "destroyer", "from": "right", "after": 0 },
+      { "type": "freighter", "from": "left", "after": 2 },
+      { "type": "hunter", "from": "left", "after": 1, "depth": 480 },
+      { "type": "escort", "from": "left", "after": 6 },
+      { "type": "freighter", "from": "left", "after": 7 }
+    ] },
+    { "units": [
+      { "type": "stalker", "from": "left", "after": 0, "depth": 560 },
+      { "type": "escort", "from": "right", "after": 1 },
+      { "type": "stalker", "from": "right", "after": 5, "depth": 300 },
+      { "type": "tanker", "from": "right", "after": 3 }
+    ] },
+    { "units": [
+      { "type": "destroyer", "from": "left", "after": 0 },
+      { "type": "escort", "from": "right", "after": 2 },
+      { "type": "hunter", "from": "right", "after": 1, "depth": 460 },
+      { "type": "hunter", "from": "left", "after": 4, "depth": 620 },
+      { "type": "stalker", "from": "right", "after": 8, "depth": 300 },
+      { "type": "escort", "from": "left", "after": 9 }
+    ] }
+  ]
+}
